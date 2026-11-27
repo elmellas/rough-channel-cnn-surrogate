@@ -163,4 +163,4 @@ demo.ipynb      prediction examples and sweeps
 ## Licence and citation
 
 MIT licence (see `LICENSE`): free to use, including the trained weights, with attribution.
-If you use this model, please cite this repository (a paper is in preparation).
+If you use this model, please for any question, like training data, just ask me iemash@cid.csic.es
