@@ -160,6 +160,7 @@ predict.py      command-line prediction
 demo.ipynb      prediction examples and sweeps
 ```
 
-## Citation
+## Licence and citation
 
+MIT licence (see `LICENSE`): free to use, including the trained weights, with attribution.
 If you use this model, please cite this repository (a paper is in preparation).
