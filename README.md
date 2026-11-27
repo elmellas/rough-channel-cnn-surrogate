@@ -1,6 +1,6 @@
 # CNN flow surrogate for 2D rough channels and fractures
 
-Ismail El Mellas, A. Stroh, K. Fukami
+I. El Mellas, A. Stroh, K. Fukami
 
 A convolutional neural network that predicts the steady (or time-averaged) flow in a periodic 2D
 rough channel or fracture from the wall geometry and the Reynolds number, in a few seconds on a
