@@ -20,8 +20,8 @@ Needs **Python 3.10 or 3.11** (TensorFlow 2.15). A GPU is not needed: on a CPU o
 a few seconds. A separate environment avoids conflicts with other TensorFlow versions:
 
 ```bash
-git clone <this repository>
-cd rough-channel-cnn-surrogate
+git clone https://github.com/elmellas/Channel-cnn-surrogate.git
+cd Channel-cnn-surrogate
 python3.11 -m venv ~/venvs/cnn_surrogate          # or: conda create -n cnn_surrogate python=3.11
 source ~/venvs/cnn_surrogate/bin/activate
 pip install -r requirements.txt
